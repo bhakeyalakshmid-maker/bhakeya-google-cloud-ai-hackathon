@@ -1,0 +1,55 @@
+﻿=== Syntax check (py_compile) ===
+py_compile: OK
+
+=== Run environment_check.py ===
+=== Domain 1 Environment Verification ===
+Python version     : 3.15.0
+Python executable  : C:\Users\ELCOT\AppData\Local\Python\pythoncore-3.15-64\python.exe
+Operating system   : Windows 11 (AMD64)
+Working directory  : C:\Users\ELCOT\Downloads\open hiring\bhakeya-google-cloud-ai-hackathon
+Jupyter            : Not installed yet (optional for Week 1)
+
+=== Run practice\variables_io_practice.py ===
+=== Variables and Data Types ===
+student_name  = 'Bhakeyalakshmi D' -> type: str
+year_of_study = 2 -> type: int
+cgpa_sample   = 8.5 -> type: float
+is_registered = True -> type: bool
+
+=== String Repetition vs Integer Multiplication ===
+"10" * 2     = '1010' (type: str)
+int("10") * 2 = 20 (type: int)
+
+=== Input/Output Conversion Example ===
+Raw input value : '20' (type: str)
+Converted age   : 20 (type: int)
+Age next year   : 21
+
+=== Run exercises\week1_conditional_loop_exercises.py ===
+=== Domain 1: Week 1 Conditional & Loop Exercises ===
+
+Exercise 1 - Even or Odd:
+  7 is Odd
+  12 is Even
+  0 is Even
+
+Exercise 2 - Grade Calculator:
+  95: Grade A
+  81: Grade B
+  64: Grade C
+  52: Grade D
+  38: Needs Improvement
+
+Exercise 3 - Sum of First N Natural Numbers:
+  Sum from 1 to 5 = 15
+  Sum from 1 to 10 = 55
+
+Exercise 4 - Multiplication Table of 4 (1 to 5):
+  4 x 1 = 4
+  4 x 2 = 8
+  4 x 3 = 12
+  4 x 4 = 16
+  4 x 5 = 20
+
+Exercise 5 - Count Vowels in Text:
+  "Google Cloud AI Hackathon" has 10 vowels
